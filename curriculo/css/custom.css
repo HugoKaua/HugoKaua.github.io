@@ -1,0 +1,221 @@
+/* ============================================================
+   Tema customizado — Hugo Kauã
+   Paleta: preto, branco e marrom | visual moderno com animações
+   Carregado DEPOIS de styles.css para sobrescrever o tema padrão
+   ============================================================ */
+
+:root {
+  --brown: #8a5a3c;
+  --brown-dark: #5c3a26;
+  --brown-light: #c8a17e;
+  --black: #121110;
+  --near-black: #1c1a18;
+  --white: #ffffff;
+  --off-white: #f7f4f0;
+  --text-dark: #201d1a;
+  --text-muted: #6f6a64;
+}
+
+/* ---------- Cor primária (sobrescreve o laranja/dourado padrão) ---------- */
+:root,
+body {
+  --bs-primary: var(--brown);
+  --bs-primary-rgb: 138, 90, 60;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--text-dark);
+}
+
+.text-primary {
+  color: var(--brown) !important;
+}
+
+/* ---------- Sidebar / navegação — preto moderno ---------- */
+#sideNav {
+  background: linear-gradient(180deg, var(--black) 0%, var(--near-black) 100%) !important;
+}
+
+#sideNav .navbar-brand .img-profile {
+  border-color: var(--brown-light) !important;
+  transition: transform 0.4s ease, border-color 0.4s ease;
+}
+#sideNav .navbar-brand:hover .img-profile {
+  transform: scale(1.05) rotate(1deg);
+  border-color: var(--white) !important;
+}
+
+#sideNav .navbar-nav .nav-item .nav-link {
+  color: rgba(255, 255, 255, 0.65);
+  position: relative;
+  transition: color 0.3s ease;
+}
+#sideNav .navbar-nav .nav-item .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: var(--brown-light);
+  transition: width 0.3s ease, left 0.3s ease;
+}
+#sideNav .navbar-nav .nav-item .nav-link:hover,
+#sideNav .navbar-nav .nav-item .nav-link.active {
+  color: var(--white);
+}
+#sideNav .navbar-nav .nav-item .nav-link:hover::after,
+#sideNav .navbar-nav .nav-item .nav-link.active::after {
+  width: 70%;
+  left: 15%;
+}
+
+/* ---------- Seções — alternância sutil de fundo para ritmo visual ---------- */
+section.resume-section:nth-of-type(even) {
+  background-color: var(--off-white);
+}
+
+section.resume-section h2 {
+  position: relative;
+  display: inline-block;
+  color: var(--text-dark);
+}
+section.resume-section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.6rem;
+  width: 3rem;
+  height: 3px;
+  background: var(--brown);
+  border-radius: 2px;
+}
+
+.subheading {
+  color: var(--brown-dark);
+}
+
+.lead {
+  color: var(--text-dark);
+}
+
+hr.m-0 {
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Ícones sociais ---------- */
+.social-icons .social-icon {
+  background-color: var(--near-black);
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-icons .social-icon:hover {
+  background-color: var(--brown);
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 8px 18px rgba(138, 90, 60, 0.35);
+}
+
+/* ---------- Ícones de skills (dev-icons) ---------- */
+.dev-icons .list-inline-item {
+  display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.dev-icons .list-inline-item i {
+  color: var(--brown-dark);
+  transition: color 0.3s ease;
+}
+.dev-icons .list-inline-item:hover {
+  transform: translateY(-6px) scale(1.1);
+}
+.dev-icons .list-inline-item:hover i {
+  color: var(--brown);
+}
+
+/* ---------- Links dentro do conteúdo (ex: links de projetos) ---------- */
+.resume-section-content a:not(.social-icon) {
+  color: var(--brown);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+.resume-section-content a:not(.social-icon):hover {
+  color: var(--brown-dark);
+  border-bottom-color: var(--brown-dark);
+}
+
+/* ---------- Cartões de experiência / projetos — leve elevação ao passar o mouse ---------- */
+.resume-section .d-flex.flex-column.flex-md-row,
+.resume-section .d-flex.flex-column.flex-md-row.mb-5 {
+  padding: 0.75rem;
+  margin-left: -0.75rem;
+  margin-right: -0.75rem;
+  border-radius: 0.75rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.resume-section .d-flex.flex-column.flex-md-row:hover {
+  background-color: rgba(138, 90, 60, 0.06);
+  transform: translateX(4px);
+}
+
+/* ---------- Botões / troféus ---------- */
+.fa-trophy.text-warning {
+  color: var(--brown) !important;
+}
+.fa-check {
+  color: var(--brown) !important;
+}
+
+/* ============================================================
+   Animações de entrada ao rolar a página (scroll reveal)
+   As classes .reveal / .is-visible são controladas via JS
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Efeito leve de fade na primeira seção (About) ao carregar a página */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#about h1,
+#about .subheading,
+#about .lead,
+#about .social-icons {
+  animation: fadeInDown 0.8s ease both;
+}
+#about .subheading {
+  animation-delay: 0.1s;
+}
+#about .lead {
+  animation-delay: 0.2s;
+}
+#about .social-icons {
+  animation-delay: 0.3s;
+}
+
+/* Respeita usuários que preferem menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  #about h1,
+  #about .subheading,
+  #about .lead,
+  #about .social-icons {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
