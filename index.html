@@ -356,7 +356,30 @@
         <div class="reveal">
             <p class="text-accent tracking-[0.2em] text-xs font-semibold mb-2 uppercase">Showcase</p>
             <h3 class="font-display text-4xl font-bold mb-2" data-i18n="projects.heading">Projetos em Destaque</h3>
-            <p class="text-gray-400 mb-10 text-sm" data-i18n="projects.subtitle">Clique em "Ver Demo" para assistir cada projeto rodando de verdade.</p>
+            <p class="text-gray-400 mb-10 text-sm" data-i18n="projects.subtitle">Veja cada projeto funcionando pela demonstração.</p>
+        </div>
+
+        <div class="card-bg rounded-2xl overflow-hidden reveal shadow-xl hover-target mb-6 grid md:grid-cols-5">
+            <a href="https://hugokaua.github.io/NetMonitor/" target="_blank" rel="noopener" class="md:col-span-3 block relative overflow-hidden group border-b md:border-b-0 md:border-r border-white/5">
+                <img src="media/netmonitor.jpg" alt="Painel do NetMonitor: cada dispositivo da rede aparece como uma porta de switch" class="w-full h-full object-cover object-left-top">
+            </a>
+            <div class="md:col-span-2 p-6 md:p-8 flex flex-col">
+                <h4 class="font-display text-2xl font-bold text-white mb-3">NetMonitor</h4>
+                <p class="text-gray-300 text-sm leading-relaxed mb-5 flex-1" data-i18n="projects.netmonitorDesc">Monitoramento de rede em tempo real. Verifica roteadores, switches, servidores e impressoras por ping, TCP e SNMP, registra quedas, mede tráfego e toner e avisa por webhook. A demonstração usa uma rede simulada.</p>
+                <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">PYTHON</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">FASTAPI</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">REACT</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">TYPESCRIPT</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">WEBSOCKET</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">SNMP</span>
+                        <span class="text-[9px] border border-gray-700 px-2 py-1 rounded text-gray-400">DOCKER</span>
+                </div>
+                <div class="flex gap-3">
+                    <a href="https://github.com/HugoKaua/NetMonitor" target="_blank" rel="noopener" data-i18n="projects.viewCode" class="flex-1 text-center bg-white/5 hover:bg-white/10 border border-white/10 text-xs py-3 rounded-lg font-bold transition-colors hover-target">Ver Código</a>
+                    <a href="https://hugokaua.github.io/NetMonitor/" target="_blank" rel="noopener" data-i18n="projects.openDemo" class="flex-1 text-center bg-accent text-black text-xs py-3 rounded-lg font-bold hover-target">Abrir demonstração</a>
+                </div>
+            </div>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
@@ -967,9 +990,11 @@
                 'specialties.card2Title': 'Redes & Cloud Computing',
                 'specialties.card2Desc': 'Amplo conhecimento em infraestrutura de redes, implantação de servidores e arquitetura em nuvem.',
                 'projects.heading': 'Projetos em Destaque',
-                'projects.subtitle': 'Clique em "Ver Demo" para assistir cada projeto rodando de verdade.',
+                'projects.subtitle': 'Veja cada projeto funcionando pela demonstração.',
                 'projects.viewCode': 'Ver Código',
                 'projects.viewDemo': '▶ Ver Demo',
+                'projects.openDemo': 'Abrir demonstração',
+                'projects.netmonitorDesc': 'Monitoramento de rede em tempo real. Verifica roteadores, switches, servidores e impressoras por ping, TCP e SNMP, registra quedas, mede tráfego e toner e avisa por webhook. A demonstração usa uma rede simulada.',
                 'projects.weatherDesc': 'App de previsão do tempo com busca por cidade (autocomplete), geolocalização, toggle °C/°F e fundo animado de acordo com o clima. 100% vanilla JS, sem build tools.',
                 'projects.netsweepDesc': 'Ferramenta de varredura de rede em Python: descobre hosts ativos por CIDR, verifica portas TCP, resolve hostname reverso e gera relatório em CSV/HTML.',
                 'projects.inventrackDesc': 'Gerenciador de inventário de ativos de TI via linha de comando, em Java puro. Arquitetura em camadas (model/repository/service/cli) com persistência em CSV.',
@@ -1025,9 +1050,11 @@
                 'specialties.card2Title': 'Networking & Cloud Computing',
                 'specialties.card2Desc': 'Broad knowledge of network infrastructure, server deployment, and cloud architecture.',
                 'projects.heading': 'Featured Projects',
-                'projects.subtitle': 'Click "View Demo" to watch each project running for real.',
+                'projects.subtitle': 'See each project working through its demo.',
                 'projects.viewCode': 'View Code',
                 'projects.viewDemo': '▶ View Demo',
+                'projects.openDemo': 'Open demo',
+                'projects.netmonitorDesc': 'Real-time network monitoring. Checks routers, switches, servers, and printers over ping, TCP, and SNMP, records outages, measures traffic and toner, and sends webhook alerts. The demo runs on a simulated network.',
                 'projects.weatherDesc': 'Weather forecast app with city search (autocomplete), geolocation, °C/°F toggle, and an animated background that matches the weather. 100% vanilla JS, no build tools.',
                 'projects.netsweepDesc': 'Network scanning tool written in Python: discovers active hosts by CIDR range, checks TCP ports, resolves reverse hostnames, and generates CSV/HTML reports.',
                 'projects.inventrackDesc': 'Command-line IT asset inventory manager written in pure Java. Layered architecture (model/repository/service/cli) with CSV persistence.',
