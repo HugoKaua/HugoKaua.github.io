@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hugo Kaua | Portfólio Premium</title>
+    <title>Hugo Kauã Alves | Suporte, Redes e Desenvolvimento</title>
+    <meta name="description" content="Portfólio de Hugo Kauã Alves: suporte técnico, redes e desenvolvimento com Python, Java e JavaScript.">
+    <meta property="og:title" content="Hugo Kauã Alves | Portfólio">
+    <meta property="og:description" content="Portfólio de Hugo Kauã Alves: suporte técnico, redes e desenvolvimento com Python, Java e JavaScript.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hugokaua.github.io/">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -382,7 +387,7 @@
             <div class="card-bg rounded-2xl overflow-hidden flex flex-col reveal delay-100 shadow-xl hover-target" data-tilt data-tilt-max="3" data-tilt-glare="true" data-tilt-max-glare="0.1">
                 <button onclick="openProjectModal('netsweep')" class="h-44 relative overflow-hidden group border-b border-white/5 hover-target block w-full text-left bg-[#0d0c0b] flex items-center justify-center">
                     <div class="font-mono text-[11px] text-green-400/80 leading-relaxed p-4 text-left w-full">
-                        <span class="text-gray-500">$</span> python -m netsweep.cli 192.168.100.0/24<br>
+                        <span class="text-gray-500">$</span> netsweep 192.168.100.0/24<br>
                         <span class="text-gray-400">Escaneando ... 6/254 hosts ativos</span><br>
                         <span class="text-gray-500">192.168.100.1   ATIVO   23,80</span><br>
                         <span class="text-gray-500">192.168.100.196 ATIVO   135,139,445</span>
@@ -795,7 +800,7 @@
             netsweep: {
                 type: 'terminal',
                 lines: [
-                    { type: 'cmd', text: 'python -m netsweep.cli 192.168.100.0/24 --csv relatorio.csv --html relatorio.html' },
+                    { type: 'cmd', text: 'netsweep 192.168.100.0/24 --csv relatorio.csv --html relatorio.html' },
                     { type: 'out', text: 'Escaneando 192.168.100.0/24 ...' },
                     { type: 'out', text: '' },
                     { type: 'out', text: 'Concluído em 47.91s — 6/254 hosts ativos' },
