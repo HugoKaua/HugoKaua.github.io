@@ -1,0 +1,11 @@
+@font-face { font-family: Archivo; src: url(fontes/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #dde4e7; color: #142430; font: 400 10.8pt/1.38 Archivo, Arial, sans-serif; }
+main { background: #fff; width: 210mm; max-width: 100%; min-height: 290mm; margin: 0 auto; padding: 12mm 17mm; }
+h1 { font-size: 23pt; font-weight: 800; line-height: 1.1; margin: 0; } h1 + p { font-size: 12.5pt; font-weight: 600; margin: 3pt 0; }
+h2 { font-size: 12.5pt; margin: 12pt 0 4pt; padding-bottom: 2pt; border-bottom: 1.2pt solid #142430; } h3 { font-size: 11pt; margin: 6pt 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12pt; } h3 span { font-weight: 400; }
+p { margin: 2pt 0; } ul { margin: 2pt 0; padding-left: 13pt; } li { margin: 1pt 0; } a { color: inherit; }
+nav { max-width: 210mm; margin: 0 auto; padding: 14px 17mm; display: flex; flex-wrap: wrap; gap: 6px 26px; font-weight: 600; } nav a { padding: 8px 0; }
+@media print { nav { display: none; } body { background: #fff; } }
+@media (max-width: 700px) { main, nav { padding-left: 20px; padding-right: 20px; } }
