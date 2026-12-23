@@ -1,17 +1,18 @@
 # hugokaua.github.io
 
-Meu portfólio e currículo, no ar em **[hugokaua.github.io](https://hugokaua.github.io)**, em português e [inglês](https://hugokaua.github.io/en/).
+Meu site de portfólio, publicado com GitHub Pages em **[hugokaua.github.io](https://hugokaua.github.io)**.
 
-- HTML e CSS puros, sem biblioteca externa: abre rápido e funciona em redes que bloqueiam CDN
-- Site e currículo (página e PDF) saem dos mesmos textos, então nunca se contradizem
-- Todo o texto fica em [`tools/gerar.py`](tools/gerar.py)
+- Página única em HTML e JavaScript puro, com Tailwind CSS via CDN
+- Textos em português e inglês
+- Demonstração de cada projeto na própria página
+- Currículo online em [`/curriculo`](https://hugokaua.github.io/curriculo/), baseado no template [Start Bootstrap Resume](https://github.com/StartBootstrap/startbootstrap-resume) (MIT)
 
-## Como alterar
+Projetos apresentados: [NetMonitor](https://github.com/HugoKaua/NetMonitor), [NetSweep](https://github.com/HugoKaua/NetSweep), [InvenTrack](https://github.com/HugoKaua/Inventrack) e [Clima Agora](https://github.com/HugoKaua/weather-app).
+
+## Como rodar
 
 ```bash
-python3 tools/gerar.py          # gera as páginas
-python3 tools/gerar.py --pdf    # gera também os PDFs do currículo (precisa do Playwright)
-python3 -m http.server 8000     # abre em http://localhost:8000
+python3 -m http.server 8000
 ```
 
-Fonte [Archivo](https://github.com/Omnibus-Type/Archivo), licença OFL.
+Depois acesse `http://localhost:8000`.
